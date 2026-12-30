@@ -1,0 +1,4 @@
+name: "skill-creator-local"
+title: "Skill Creator 本地适配（脚手架+校验）"
+description: "给本地 skills 目录做脚手架与校验：新建技能、沉淀重复流程成技能、检查现有技能的 frontmatter/触发描述/脚本风险时使用。借 OpenAI skill-creator 的方法（脚手架+校验），不装其原脚本。"
+category: "Custom"
